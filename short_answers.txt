@@ -1,0 +1,48 @@
+"""
+Week 4 Assignment
+Short Answer Questions
+
+"""
+
+# Q1: Explain how AI-driven code generation tools (e.g., GitHub Copilot) reduce development time. What are their limitations?
+
+"""
+AI-driven code generation tools like GitHub Copilot use large language models trained on millions of code samples to
+suggest code snippets, functions, or even entire modules in real time. They help developers write boilerplate code faster,
+reduce syntax errors, and increase productivity by providing intelligent autocomplete suggestions. These tools can also
+assist in learning new frameworks or languages by showing relevant examples.
+
+However, their limitations include:
+- Accuracy issues: Suggestions may not always be logically correct or optimized.
+- Security risks: Generated code can introduce vulnerabilities if blindly accepted.
+- Dependence: Overreliance may reduce a developer’s problem-solving or debugging skills.
+- Context limitations: AI may misunderstand project-specific logic or architecture.
+"""
+
+
+# Q2: Compare supervised and unsupervised learning in the context of automated bug detection.
+
+"""
+Supervised learning uses labeled data — examples of code with known bugs and fixes — to train models that classify
+or predict future bugs. It’s effective when large annotated datasets exist and can pinpoint specific bug patterns.
+
+Unsupervised learning, on the other hand, works with unlabeled code data to detect anomalies or unusual behavior
+patterns (e.g., unusual API calls or logic flows). It’s ideal for uncovering new or unseen bug types that aren’t
+explicitly labeled.
+
+In summary, supervised models detect *known* bugs efficiently, while unsupervised models help uncover *unknown* or
+emerging issues.
+"""
+
+
+# Q3: Why is bias mitigation critical when using AI for user experience personalization?
+
+"""
+Bias mitigation is essential because personalization systems directly influence how users interact with digital
+platforms. If the AI model learns biased patterns — for instance, favoring certain demographics, genders, or behaviors —
+it can lead to unfair or exclusionary experiences. This not only affects user trust but may also breach ethical and
+legal standards.
+
+By applying fairness tools, diverse training data, and continuous monitoring, developers can ensure that personalized
+recommendations remain inclusive, transparent, and equitable for all user groups.
+"""

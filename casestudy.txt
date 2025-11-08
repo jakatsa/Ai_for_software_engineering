@@ -1,0 +1,11 @@
+How does AIOps improve software deployment efficiency? Provide two examples.
+
+AIOps (Artificial Intelligence for IT Operations) improves software deployment efficiency by automating repetitive DevOps tasks and providing predictive insights that reduce downtime and human error. It uses machine learning to analyze large volumes of operational data, detect anomalies, and optimize system performance before issues affect production.
+
+Example 1:
+Harness uses AIOps to automate deployment rollbacks. When a deployment fails, the system instantly detects performance degradation and rolls back to a stable version without human intervention. This shortens recovery time and maintains application reliability.
+
+Example 2:
+Netflix applies AIOps in its continuous delivery pipeline to monitor performance in real time. It predicts potential deployment issues, dynamically allocates resources, and prevents user-impacting failures. As a result, Netflix achieves faster, safer, and more efficient updates to its streaming services.
+
+Overall, AIOps transforms traditional DevOps into an intelligent, self-optimizing system that accelerates software delivery while maintaining stability. 

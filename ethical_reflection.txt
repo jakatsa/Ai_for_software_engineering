@@ -1,0 +1,7 @@
+## Part 3: Ethical Reflection (10%)
+
+When deploying a predictive model for resource allocation, it’s important to consider possible biases in the dataset. For example, the Breast Cancer dataset may not fully represent all demographic groups (e.g., certain age ranges, ethnicities, or medical institutions). If the data primarily reflects one population, the model’s predictions might unfairly generalize to others, leading to unequal treatment or resource distribution.
+
+Biases can also emerge from how labels are defined or how features are weighted. A model may learn patterns that favor specific groups simply because they appear more often in the data.
+
+To address this, fairness tools like **IBM AI Fairness 360 (AIF360)** can be integrated. These tools provide metrics to detect bias, such as disparate impact or statistical parity, and apply techniques like reweighting or adversarial debiasing. Using such frameworks ensures that models are more transparent, equitable, and ethically responsible in real-world deployment.
